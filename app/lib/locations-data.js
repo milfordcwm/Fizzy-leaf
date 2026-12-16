@@ -3,10 +3,12 @@ export const LOCATION_CITIES = [
   "Thompson's Station",
   'Spring Hill',
   'Franklin',
+  'Brentwood',
   'Columbia',
   'Nashville',
   'Old Hickory',
   'College Grove',
+  'Murfreesboro',
 ];
 
 export const LOCATIONS = [
@@ -169,6 +171,26 @@ export const LOCATIONS = [
     city: 'Nashville',
     name: 'Honest Coffee (West Nashville)',
     addr: '3820 Charlotte Ave #135, Nashville, TN 37209',
+  },
+  {
+    city: 'Murfreesboro',
+    name: 'The Savory Nest',
+    addr: '1862 Memorial Blvd, Murfreesboro, TN 37129',
+  },
+  {
+    city: 'Brentwood',
+    name: 'Chill-N Ice Cream',
+    addr: '5002 Thoroughbred Ln, Brentwood, TN 37027',
+  },
+  {
+    city: 'Franklin',
+    name: 'Mission Cigar & Social',
+    addr: '121 3rd Ave N, Franklin, TN 37064',
+  },
+  {
+    city: 'Franklin',
+    name: 'Southerner\'s Coffee (Columbia State)',
+    addr: '1228 Liberty Pike, Franklin, TN 37067',
   },
 ];
 
