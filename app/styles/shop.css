@@ -251,6 +251,36 @@
   color: var(--leaf-dark);
 }
 
+/* ── Local delivery prompt ── */
+.local-prompt {
+  position: fixed;
+  left: 1.3rem;
+  bottom: 1.3rem;
+  z-index: 1100;
+  width: min(340px, calc(100vw - 2.6rem));
+  padding: 1.25rem;
+  background: var(--warm-white);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-lg);
+}
+.local-prompt p { margin: 0 0 0.75rem; font-size: 0.92rem; }
+.local-prompt .local-prompt-title {
+  padding-right: 1.5rem;
+  font-weight: 700;
+  color: var(--maroon-dark);
+}
+.local-prompt-close {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.75rem;
+  border: none;
+  background: none;
+  font-size: 1.4rem;
+  cursor: pointer;
+  color: var(--text-muted);
+}
+
 /* ── Responsive ── */
 @media (max-width: 968px) {
   .shop-layout { grid-template-columns: 1fr; gap: 2rem; max-width: 560px; margin: 0 auto; }
@@ -260,6 +290,7 @@
   /* navbar is hidden on phones — drop the top padding that cleared it */
   .section { padding: 3rem 0 4rem; }
   .shop-details h3 { font-size: 1.7rem; }
+  .local-prompt { bottom: 6rem; }
 }
 @media (max-width: 480px) {
   .pack-selector { flex-direction: column; }

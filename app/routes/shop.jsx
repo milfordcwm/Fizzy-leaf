@@ -1,4 +1,6 @@
+import {LocalDeliveryPrompt} from '~/components/LocalDeliveryPrompt';
 import {ShopConfigurator} from '~/components/ShopConfigurator';
+import {isVisitorInDeliveryArea} from '~/lib/deliveryGeo';
 import {discountRatesByPurchaseType} from '~/lib/discountedPrice';
 import {
   hasDiscountCodes,
@@ -7,18 +9,20 @@ import {
   peekDiscountPreview,
 } from '~/lib/discountPreview';
 import {loadDisplayPrices} from '~/lib/product';
+import {useLoaderData} from 'react-router';
 import {logInfo} from '~/lib/log';
 
 export const meta = () => {
   return [{title: 'Shop · Fizzy Leaf'}];
 };
 
-export async function loader({context}) {
+export async function loader({context, request}) {
   const loaded = await loadDisplayPrices(context.storefront, context.env);
   const cart = await context.cart.get();
   const previewRates = discountPreviewForCart(context, cart);
   logInfo('shop-loader', 'returning prices to UI', loaded);
-  return {...loaded, previewRates};
+  const nearby = isVisitorInDeliveryArea(request.headers);
+  return {...loaded, previewRates, nearby};
 }
 
 function discountPreviewForCart(context, cart) {
@@ -36,6 +40,8 @@ function discountPreviewForCart(context, cart) {
 }
 
 export default function ShopPage() {
+  const {nearby} = useLoaderData();
+
   return (
     <section id="shop" className="section section--cream">
       <div className="container">
@@ -48,6 +54,7 @@ export default function ShopPage() {
           </p>
         </div>
         <ShopConfigurator />
+        {nearby ? <LocalDeliveryPrompt /> : null}
       </div>
     </section>
   );
