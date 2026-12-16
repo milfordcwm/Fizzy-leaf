@@ -54,16 +54,6 @@ export const LOCATIONS = [
   },
   {
     city: 'Franklin',
-    name: 'The Good Cup',
-    addr: '2181 Hillsboro Rd, Franklin, TN 37069',
-  },
-  {
-    city: 'Spring Hill',
-    name: 'The Brunch Collective',
-    addr: '5323 Main St, Spring Hill, TN 37174',
-  },
-  {
-    city: 'Franklin',
     name: 'The Coffee House (Downtown Franklin)',
     addr: '144 2nd Ave N, Franklin, TN 37064',
   },
@@ -76,21 +66,6 @@ export const LOCATIONS = [
     city: 'Spring Hill',
     name: 'Abundant Provisions',
     addr: '5322 Main St, Spring Hill, TN 37174',
-  },
-  {
-    city: 'Columbia',
-    name: "Bruno's Italian Deli & Market",
-    addr: '2500 Hospitality Ln, Columbia, TN 38401',
-  },
-  {
-    city: 'Columbia',
-    name: 'Legacy Coffee Co',
-    addr: '2549 Nashville Hwy Ste B, Columbia, TN 38401',
-  },
-  {
-    city: 'Franklin',
-    name: 'North Arrow Coffee Co',
-    addr: '406 Church St, Franklin, TN 37064',
   },
   {
     city: 'Columbia',
