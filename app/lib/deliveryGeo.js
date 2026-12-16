@@ -34,6 +34,13 @@ export function haversineMiles(lat1, lng1, lat2, lng2) {
   return EARTH_RADIUS_MI * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
 }
 
+export function isVisitorInDeliveryArea(headers) {
+  const lat = parseFloat(headers.get('oxygen-buyer-latitude'));
+  const lng = parseFloat(headers.get('oxygen-buyer-longitude'));
+  if (!Number.isFinite(lat) || !Number.isFinite(lng)) return false;
+  return haversineMiles(ORIGIN.lat, ORIGIN.lng, lat, lng) <= DELIVERY_RADIUS_MI;
+}
+
 export async function checkDeliveryAddress(address) {
   const trimmed = address.trim();
   if (!trimmed) return {status: CHECK_STATUS.empty, query: trimmed};
