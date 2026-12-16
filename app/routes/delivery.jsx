@@ -46,22 +46,23 @@ export default function DeliveryPage() {
                 <strong>$0</strong>
               </li>
               <li>
-                <span>12 pack</span>
+                <span>12 pack subscription</span>
                 <strong>$30/mo</strong>
               </li>
               <li>
-                <span>24 pack</span>
+                <span>24 pack subscription</span>
                 <strong>$57/mo</strong>
               </li>
               <li>
-                <span>48 pack</span>
+                <span>48 pack subscription</span>
                 <strong>$110/mo</strong>
               </li>
             </ul>
             <p className="delivery-note">
-              Typical monthly drop-off if we set something up.{' '}
-              <strong>Not a one-time shop order</strong> — those ship TN-wide
-              from the <Link to="/shop">Shop</Link>.
+              These prices are only for monthly subscriptions.{' '}
+              <strong>Just want it once?</strong> Order from the{' '}
+              <Link to="/shop">Shop</Link> at the regular price. Within 30
+              miles, you can choose free local delivery at checkout.
             </p>
           </div>
           <DeliveryChecker />

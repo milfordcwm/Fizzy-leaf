@@ -25,11 +25,15 @@ export function LocalDeliveryPrompt() {
       </button>
       <p className="local-prompt-title">Hey, looks like you&apos;re nearby!</p>
       <p>
-        Instead of buying online, you can get local delivery. I&apos;ll drop off
-        your Fizzy Leaf with no delivery fee within 30 miles of College Grove.
+        Within 30 miles of College Grove? Subscribe and I&apos;ll drop off a
+        12-pack for $30 a month, with no delivery fee.
+      </p>
+      <p>
+        Just want it once? Choose local delivery at checkout. It&apos;s free, at
+        the regular price.
       </p>
       <Link to="/delivery" className="btn btn-primary">
-        Check local delivery
+        See the $30 subscription
       </Link>
     </div>
   );
