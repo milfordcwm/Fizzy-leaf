@@ -150,7 +150,7 @@ export function ShopConfigurator() {
   );
 }
 
-function AddButton({fetcher, onAdded}) {
+export function AddButton({fetcher, onAdded}) {
   const prevState = useRef(fetcher.state);
   const [failed, setFailed] = useState(false);
   const busy = fetcher.state !== 'idle';

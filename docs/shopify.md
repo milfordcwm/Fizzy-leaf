@@ -31,7 +31,7 @@ Shop UI loads display prices from Storefront API (`loadDisplayPrices`). One-time
 | 12 | $43.00 | $34.40/mo |
 | 24 | $79.00 | $63.20/mo |
 
-**Local delivery is not Shopify.** `/delivery` is a custom 30-mile map + inquiry (Formspark `vwsJT57aO`, `topic=local-delivery-inquiry`) for a direct deal with Christian. Address check geocodes on the server (US Census first, Nominatim fallback). Listed 12/$35, 24/$65, 48/$120 + $3 are informational only — no cart, no 48-pack variant, no checkout.
+**Local delivery.** `/delivery` sells the unlisted product `local-monthly-subscription` through the cart (`~/lib/localSubscription.js`): 12-pack $29.99/mo, 24-pack $59.99/mo. Shopify local delivery (30 mi, free) is its only fulfilment method, because the Tennessee shipping rates apply to the "Home page" collection only. Keep this product out of that collection, and add any new shippable product to it. The 48-pack ($110/mo) is still an inquiry through the address checker (Formspark `vwsJT57aO`, `topic=local-delivery-inquiry`).
 
 ## Checkout
 
