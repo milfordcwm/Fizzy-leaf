@@ -1,5 +1,6 @@
-import {Link} from 'react-router';
-import {ElfsightEmbed} from '~/components/ElfsightEmbed';
+import {Link, useLoaderData} from 'react-router';
+import {InstagramFeed} from '~/components/instagram/InstagramFeed';
+import {loadInstagramFeed} from '~/lib/instagram/feed';
 
 export const meta = () => {
   return [
@@ -7,7 +8,12 @@ export const meta = () => {
   ];
 };
 
+export async function loader({context}) {
+  return {instagramFeed: await loadInstagramFeed(context)};
+}
+
 export default function Homepage() {
+  const {instagramFeed} = useLoaderData();
   return (
     <>
       <section id="home" className="hero">
@@ -71,7 +77,7 @@ export default function Homepage() {
         <div className="section-inner" style={{textAlign: 'center'}}>
           <span className="eyebrow">Follow Along</span>
           <h2>Follow Fizzy Leaf on Instagram</h2>
-          <ElfsightEmbed />
+          <InstagramFeed feed={instagramFeed} />
         </div>
       </section>
     </>
