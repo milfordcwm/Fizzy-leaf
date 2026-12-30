@@ -109,7 +109,7 @@
 .ig-lightbox {
   position: fixed;
   inset: 0;
-  z-index: 1000;
+  z-index: 1400;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -127,7 +127,7 @@
   position: relative;
   display: flex;
   width: min(980px, 100%);
-  max-height: min(88vh, 760px);
+  height: min(88vh, 760px);
   background: var(--warm-white);
   border-radius: var(--radius);
   overflow: hidden;
@@ -150,7 +150,7 @@
   object-fit: contain;
   user-select: none;
 }
-.ig-media--reel { aspect-ratio: 9 / 16; flex: none; height: min(88vh, 760px); }
+.ig-media--reel { aspect-ratio: 9 / 16; flex: none; height: 100%; }
 .ig-media--reel iframe { width: 100%; height: 100%; border: 0; background: #fff; }
 .ig-play {
   position: absolute;
@@ -266,10 +266,10 @@
   .ig-avatar img { width: 60px; height: 60px; }
   .ig-follow { width: 100%; text-align: center; }
   .ig-lightbox { padding: 0; align-items: stretch; }
-  .ig-dialog { flex-direction: column; max-height: none; height: 100%; border-radius: 0; overflow-y: auto; }
+  .ig-dialog { flex-direction: column; height: 100%; border-radius: 0; overflow-y: auto; }
   .ig-media, .ig-media--reel { flex: none; height: auto; width: 100%; aspect-ratio: 4 / 5; }
   .ig-media--reel { aspect-ratio: 9 / 16; max-height: 78vh; }
-  .ig-details { min-width: 0; }
+  .ig-details { min-width: 0; padding-bottom: 4.5rem; }
   .ig-caption { overflow: visible; }
   .ig-close { position: fixed; top: 10px; right: 10px; background: rgba(0, 0, 0, 0.45); border-radius: 50%; }
   .ig-step { position: fixed; top: auto; bottom: 14px; transform: none; box-shadow: var(--shadow-md); }
