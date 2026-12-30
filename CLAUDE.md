@@ -32,6 +32,7 @@ npm run build && npm run lint
 | Behaviors | [docs/behaviors.md](docs/behaviors.md) |
 | Cart / `/discount` / Oxygen | [docs/shopify.md](docs/shopify.md) |
 | Images | [docs/images.md](docs/images.md) |
+| Instagram feed + daily update | [docs/instagram-feed.md](docs/instagram-feed.md) |
 | Hydrogen port plan | [docs/plans/2026/08/2026-08-22_hydrogen-storefront.md](docs/plans/2026/08/2026-08-22_hydrogen-storefront.md) |
 | Oxygen / DNS cutover | [docs/plans/2026/08/2026-08-23_hydrogen-oxygen-cutover.md](docs/plans/2026/08/2026-08-23_hydrogen-oxygen-cutover.md) |
 | Post-launch checkout domain | [docs/plans/2026/08/2026-08-28_post-launch-checkout-domain.md](docs/plans/2026/08/2026-08-28_post-launch-checkout-domain.md) |
